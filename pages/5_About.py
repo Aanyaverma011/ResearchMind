@@ -18,14 +18,14 @@ with ui.band("white"):
             ui.html('<div class="card-name">Our idea</div>')
             st.write(
                 "Good research takes hours of searching, opening tabs, reading and note-taking. "
-                "ResearchMind gives each of those jobs to a specialized AI agent. They work in order, "
+                "ResearchMind gives each of those jobs to a specialized AI agent or chain. They work in order, "
                 "pass their results along, and a final critic checks the finished report."
             )
             st.write("The result is a structured, source-linked report you can read in minutes, download, and verify.")
     with right:
         with ui.box():
             ui.html(
-                '<div class="card-name">At a glance</div><ul class="ticks"><li>4 AI components</li>'
+                '<div class="card-name">At a glance</div><ul class="ticks"><li>2 agents + 2 chains</li>'
                 "<li>3 sources per report</li><li>Markdown and text export</li><li>Last 5 reports saved in the sidebar</li></ul>"
             )
 
