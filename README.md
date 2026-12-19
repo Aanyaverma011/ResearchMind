@@ -241,12 +241,15 @@ Verdict:
 The Streamlit application presents the generated report, source information, and critic feedback.
 
 Users can also access previous research entries and export reports.
+<img width="1470" height="956" alt="Screenshot 2026-12-19 at 3 52 17 PM" src="https://github.com/user-attachments/assets/ca2559dd-1217-42c8-a2ab-e9f2b10680ee" />
+<img width="1470" height="956" alt="Screenshot 2026-12-19 at 3 52 42 PM" src="https://github.com/user-attachments/assets/3f062dc3-3534-464b-ae59-7a56f7fb2b70" />
 
-<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/0026d24e-54b1-407a-95e6-d5537bc043a7" />
+<img width="1470" height="956" alt="Screenshot 2026-12-19 at 3 52 26 PM" src="https://github.com/user-attachments/assets/cfff842a-408d-4606-b34f-2d7ae173cb31" />
 
-<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/3caca141-15ad-43b4-b8b4-affb5151ffe2" />
+<img width="1470" height="956" alt="Screenshot 2026-12-19 at 3 52 31 PM" src="https://github.com/user-attachments/assets/26dbaddb-c4e0-4a9f-87dc-9e1f9f3c327d" />
 
-<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/9818ddac-0764-4645-9267-da5aeab600ed" />
+<img width="1470" height="956" alt="Screenshot 2026-12-19 at 3 52 36 PM" src="https://github.com/user-attachments/assets/8d842843-382e-441d-8a77-dcfe7fc31840" />
+
 
 ---
 
