@@ -5,11 +5,13 @@
 
 ResearchMind uses LangChain, Groq, and Tavily to gather web information, extract relevant content from webpages, generate structured research reports, and evaluate the generated output.
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge)](https://research-mind-ai-agent.streamlit.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github)](https://github.com/Aanyaverma011/ResearchMind)
-[![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python)](https://www.python.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-App-red?style=for-the-badge&logo=streamlit)](https://streamlit.io/)
-[![LangChain](https://img.shields.io/badge/LangChain-Multi--Agent-orange?style=for-the-badge)](https://www.langchain.com/)
+<img width="1470" height="956" alt="Screenshot 2026-12-19 at 3 47 48 PM" src="https://github.com/user-attachments/assets/a950510e-85ca-4dd9-a653-d7ea4cfe2767" />
+<img width="1470" height="956" alt="Screenshot 2026-12-19 at 3 47 55 PM" src="https://github.com/user-attachments/assets/c169a94f-4474-43ff-bc2a-69cd98318afd" />
+<img width="1470" height="956" alt="Screenshot 2026-12-19 at 3 48 00 PM" src="https://github.com/user-attachments/assets/cc70e346-c7ba-4fc4-bb58-1b71ea67bad9" />
+<img width="1470" height="956" alt="Screenshot 2026-12-19 at 3 48 12 PM" src="https://github.com/user-attachments/assets/991e8f1e-f4ce-4ad6-b963-e191e53d9f28" />
+<img width="1470" height="956" alt="Screenshot 2026-12-19 at 3 48 44 PM" src="https://github.com/user-attachments/assets/ce98030d-9da5-43ec-b5b0-08faf4219101" />
+<img width="1470" height="956" alt="Screenshot 2026-12-19 at 3 48 48 PM" src="https://github.com/user-attachments/assets/b46a7f7b-951d-4f9e-a003-a947ecdef44d" />
+
 
 ---
 
