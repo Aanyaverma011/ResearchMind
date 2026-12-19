@@ -7,7 +7,7 @@ ui.setup("How It Works")
 ui.page_title(
     "How it works",
     'From Question to Report in <span class="uline">Four Steps</span>',
-    "ResearchMind chains four specialized AI components. Each one does a single job well "
+    "ResearchMind uses two AI agents and two LLM chains. Each one does a single job well "
     "and hands its result to the next.",
 )
 
