@@ -19,7 +19,7 @@ with ui.band("white"):
         "<p>Students get structured first drafts. Professionals get fast overviews. Everyone gets sources to "
         "verify. That is the future of research we are building.</p></div>"
         '<div class="s3">'
-        f'<div>{ui.icon(ui.ICONS["users"], "#e8601c", 30)}<div class="n">4</div><div class="l">AI Agents</div></div>'
+        f'<div>{ui.icon(ui.ICONS["users"], "#e8601c", 30)}<div class="n">2+2</div><div class="l">AI Agents &amp; Chains</div></div>'
         f'<div>{ui.icon(ui.ICONS["briefcase"], "#e8601c", 30)}<div class="n">3</div><div class="l">Sources per Report</div></div>'
         f'<div>{ui.icon(ui.ICONS["check"], "#e8601c", 30)}<div class="n">10</div><div class="l">Point Critic Score</div></div></div>'
         '<div class="s2">'
