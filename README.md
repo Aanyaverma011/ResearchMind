@@ -5,6 +5,12 @@
 
 ResearchMind uses LangChain, Groq, and Tavily to gather web information, extract relevant content from webpages, generate structured research reports, and evaluate the generated output.
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge)](https://research-mind-ai-agent.streamlit.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github)](https://github.com/Aanyaverma011/ResearchMind)
+[![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-App-red?style=for-the-badge&logo=streamlit)](https://streamlit.io/)
+[![LangChain](https://img.shields.io/badge/LangChain-Multi--Agent-orange?style=for-the-badge)](https://www.langchain.com/)
+
 
 ---
 
