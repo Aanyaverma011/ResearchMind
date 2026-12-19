@@ -1,10 +1,9 @@
 # 🔬 ResearchMind — Multi-Agent AI Research Assistant
 
-> An AI-powered research assistant that automates web research through a structured workflow: 
-Search → Read → Write → Critique.
+> An AI-powered research assistant that automates web research through a structured workflow:
+> Search → Read → Write → Critique.
 
 ResearchMind uses LangChain, Groq, and Tavily to gather web information, extract relevant content from webpages, generate structured research reports, and evaluate the generated output.
-
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge)](https://research-mind-ai-agent.streamlit.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github)](https://github.com/Aanyaverma011/ResearchMind)
@@ -82,86 +81,83 @@ The Search and Reader components are tool-enabled agents, while Writer and Criti
                     ┌──────────────────┐
                     │  Final Research  │
                     │      Report      │
-                    ___________________
+                    └──────────────────┘
 ```
-✨ **Key Features**
 
-🔎 **AI-Powered Web Research**
+---
+
+## ✨ Key Features
+
+### 🔎 AI-Powered Web Research
 
 - Searches the web using the Tavily API.
-
 - Retrieves relevant search results, titles, URLs, and snippets.
-
 - Retrieves up to three search results per query.
 
-🤖 **Multi-Stage AI Workflow**
+### 🤖 Multi-Stage AI Workflow
 
 - Two specialized agents handle web search and source reading.
-
 - Two LLM chains handle report writing and evaluation.
-
 - Each component has a clearly defined responsibility.
 
-📖 **Webpage Content Extraction**
+### 📖 Webpage Content Extraction
 
 - Uses Requests to retrieve webpage content.
-
 - Uses BeautifulSoup to parse HTML and extract readable text.
-
 - Removes common irrelevant HTML elements before extracting content.
 
-📝 **Automated Report Generation**
+### 📝 Automated Report Generation
 
 The Writer generates a structured report containing:
 
 - Introduction
-
 - Key Findings
-
 - Conclusion
-
 - Sources
 
-🧐 **AI-Based Report Evaluation**
+### 🧐 AI-Based Report Evaluation
 
 The Critic evaluates the generated report based on:
 
 - Factual quality
-
 - Clarity
-
 - Completeness
-
 - Structure
 
 It provides a score out of 10, along with strengths, improvement suggestions, and a verdict.
 
 The critique is an LLM-generated assessment, not independent verification of every factual claim.
 
-📚 **Research History**
+### 📚 Research History
 
 - Stores previous research topics and generated reports.
+- Uses a local JSON file (`research_history.json`) for history storage.
 
-- Uses a local JSON file (research_history.json) for history storage.
+### 🎨 Interactive Multi-Page Streamlit Website
 
-🎨 **Interactive Streamlit Dashboard**
-
-- Research topic input
-
+- Modern, responsive design with a custom navbar, landing sections, and footer
+- Research topic input with quick topics and one-click topic cards
 - Pipeline execution status
-
-- Research history
-
+- Research history in the sidebar
 - Report display
-
 - Source information and links
-
 - Critic feedback and score
-
 - Report export in Markdown and text formats
 
+---
 
-🛠️ **Tech Stack:**
+## 🗂️ Pages
+
+| Page | Purpose |
+|------|---------|
+| **Home** | Hero section, research tool, results, popular topics, and FAQ preview |
+| **About Us** | Mission, who ResearchMind is for, and the creator |
+| **How It Works** | Step-by-step explanation of the Search → Read → Write → Critique workflow |
+| **FAQ** | Answers to common questions, grouped by category |
+| **Contact** | Email details and a message form that opens the user's email app |
+| **About** | The idea behind the project and the technology stack |
+
+---
 
 ## 🛠️ Technologies Used
 
@@ -178,8 +174,9 @@ The critique is an LLM-generated assessment, not independent verification of eve
 | Git & GitHub | Version control and source management |
 | Streamlit Community Cloud | Application deployment |
 
+---
 
-🔄 **How It Works**
+## 🔄 How It Works
 
 **Step 1 — Enter a Research Topic**
 
@@ -187,11 +184,13 @@ The user enters a research topic in the ResearchMind interface.
 
 Example:
 
+```text
 Artificial Intelligence in Healthcare
+```
 
 **Step 2 — Search Agent**
 
-The Search Agent uses Tavily search tool to discover relevant web sources.
+The Search Agent uses the Tavily search tool to discover relevant web sources.
 
 It collects:
 
@@ -207,13 +206,10 @@ The Reader Agent selects one relevant URL from the search results and invokes th
 The scraping process:
 
 1. Sends an HTTP request using Requests.
-
 2. Parses the returned HTML using BeautifulSoup.
-
 3. Removes common unnecessary elements such as scripts, styles, navigation, and footer sections.
-
 4. Extracts readable text and limits the extracted content to 5,000 characters.
-   
+
 **Step 4 — Writer Chain**
 
 The Writer Chain receives the research topic and collected research information.
@@ -224,6 +220,7 @@ It generates a structured report containing an introduction, key findings, concl
 
 The Critic evaluates the generated report and provides:
 
+```text
 Score: X/10
 
 Strengths:
@@ -236,6 +233,7 @@ Areas to Improve:
 
 Verdict:
 ...
+```
 
 **Step 6 — Final Result**
 
@@ -249,82 +247,122 @@ Users can also access previous research entries and export reports.
 
 <img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/9818ddac-0764-4645-9267-da5aeab600ed" />
 
+---
 
-📂 **Project Structure**
+## 📂 Project Structure
 
+```text
 ResearchMind/
 │
-├── app.py                  # Streamlit user interface
+├── app.py                  # Home page: hero, research tool, results, landing sections
+│
+├── ui.py                   # Shared design: theme CSS, navbar, sections, footer
 │
 ├── agents.py               # Search & Reader agents + Writer & Critic chains
 │
 ├── tools.py                # Tavily search and web scraping tools
 │
-├── pipeline.py             # Main research pipeline
+├── pipeline.py             # Command-line version of the research pipeline
+│
+├── pages/                  # Additional website pages
+│   ├── 1_About_Us.py
+│   ├── 2_How_It_Works.py
+│   ├── 3_FAQ.py
+│   ├── 4_Contact.py
+│   └── 5_About.py
+│
+├── assets/                 # Logo files
+│
+├── static/                 # Poppins font files
+│
+├── .streamlit/
+│   └── config.toml         # Streamlit theme and server settings
 │
 ├── requirements.txt        # Python dependencies
 │
 ├── .gitignore              # Ignored files and secrets
 │
 └── README.md               # Project documentation
+```
 
+---
 
-⚙️ **Installation & Setup**
+## ⚙️ Installation & Setup
 
 **1. Clone the Repository**
 
-git clone YOUR_GITHUB_REPO_URL
+```bash
+git clone https://github.com/Aanyaverma011/ResearchMind.git
 cd ResearchMind
+```
 
 **2. Create a Virtual Environment**
 
+```bash
 python -m venv .venv
+```
 
 Activate it:
 
-**macOS / Linux**
+macOS / Linux:
 
+```bash
 source .venv/bin/activate
+```
 
-**Windows**
+Windows:
 
+```bash
 .venv\Scripts\activate
+```
 
 **3. Install Dependencies**
 
+```bash
 pip install -r requirements.txt
+```
 
 **4. Configure API Keys**
 
-Create a .env file in the project root:
+Create a `.env` file in the project root:
 
+```env
 GROQ_API_KEY=your_groq_api_key
 TAVILY_API_KEY=your_tavily_api_key
+```
 
-⚠️ Never commit your .env file or API keys to GitHub.
+⚠️ Never commit your `.env` file or API keys to GitHub.
 
 **5. Run the Application**
 
+```bash
 streamlit run app.py
+```
 
 The application will open in your browser.
 
-🔐 **Environment Variables**
+---
+
+## 🔐 Environment Variables
 
 ResearchMind requires the following API keys:
 
-| Variable |	Purpose |
-| GROQ_API_KEY |	Provides LLM inference through Groq |
-| TAVILY_API_KEY | Provides web search capabilities |
+| Variable | Purpose |
+|----------|---------|
+| `GROQ_API_KEY` | Provides LLM inference through Groq |
+| `TAVILY_API_KEY` | Provides web search capabilities |
 
 For deployment, these keys are configured securely using Streamlit Secrets rather than being stored in the GitHub repository.
 
-☁️ **Deployment**
+---
+
+## ☁️ Deployment
 
 ResearchMind is deployed on Streamlit Community Cloud.
 
 The deployment workflow is:
 
+```text
 GitHub Repository
         │
         ▼
@@ -341,42 +379,49 @@ Deploy Application
         │
         ▼
 Public ResearchMind URL
+```
 
 The live application is available here:
 
-👉 ResearchMind — Live Demo
+👉 [ResearchMind — Live Demo](https://research-mind-ai-agent.streamlit.app/)
 
-🚀 **Future Improvements**
+---
+
+## 🚀 Future Improvements
 
 Some possible improvements for future versions include:
 
- Multiple-source research instead of a single source
- PDF and document research
- Citation generation
- Export reports as PDF
- More advanced source verification
- Research topic suggestions
- User authentication
- Database-backed research history
- More specialized research agents
- Improved report visualization
- 
-🎯 **Learning Outcomes**
+- Multiple-source research instead of a single source
+- PDF and document research
+- Citation generation
+- Export reports as PDF
+- More advanced source verification
+- Research topic suggestions
+- User authentication
+- Database-backed research history
+- More specialized research agents
+- Improved report visualization
+
+---
+
+## 🎯 Learning Outcomes
 
 Building ResearchMind helped explore practical concepts including:
 
-Multi-agent AI systems
-LangChain agent orchestration
-LLM-powered applications
-Prompt engineering
-Web search API integration
-Web scraping and HTML parsing
-AI-generated content evaluation
-Streamlit application development
-API integration and environment variable management
-Git & GitHub and Cloud deployment
+- Multi-agent AI systems
+- LangChain agent orchestration
+- LLM-powered applications
+- Prompt engineering
+- Web search API integration
+- Web scraping and HTML parsing
+- AI-generated content evaluation
+- Streamlit application development and multi-page UI design
+- API integration and environment variable management
+- Git & GitHub and cloud deployment
 
-👩‍💻 **Author**
+---
+
+## 👩‍💻 Author
 
 **Aanya Verma**
 
@@ -384,12 +429,8 @@ B.Tech Computer Science & Engineering
 IET Lucknow
 
 **Connect**
-💻 GitHub: https://github.com/Aanyaverma011
-💼 LinkedIn: https://www.linkedin.com/in/aanya-verma-74a1872a3/
+
+- 💻 GitHub: https://github.com/Aanyaverma011
+- 💼 LinkedIn: https://www.linkedin.com/in/aanya-verma-74a1872a3/
 
 If you find ResearchMind useful or interesting, consider giving the repository a ⭐ on GitHub!
-
-
-
-
-                    └──────────────────┘

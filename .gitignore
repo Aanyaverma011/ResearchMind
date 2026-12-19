@@ -16,3 +16,7 @@ __pycache__/
 
 # Local research history
 research_history.json
+
+# Local user data created by the app
+subscribers.json
+contact_messages.json
