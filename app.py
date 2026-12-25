@@ -303,7 +303,7 @@ if results:
     with metric1:
         st.metric("Sources", len(sources))
     with metric2:
-        st.metric("Agents", "4")
+        st.metric("Agents & Chains", "2+2")
     with metric3:
         st.metric("Research Time", f"{st.session_state.research_time:.1f}s")
     with metric4:
